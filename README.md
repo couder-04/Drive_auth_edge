@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="DriveAuth Edge: Pay from the car with a face or fingerprint" /></p>
+
 # DriveAuth Edge
 
 [![CI](https://github.com/couder-04/Drive_auth_edge/actions/workflows/ci.yml/badge.svg)](https://github.com/couder-04/Drive_auth_edge/actions/workflows/ci.yml)
