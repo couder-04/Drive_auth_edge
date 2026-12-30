@@ -707,7 +707,6 @@ async def _lifespan(app: FastAPI):
         from driveauth import config
         from hardware.fleet_telemetry import (
             FleetTelemetryReporter,
-            fleet_opt_in_enabled,
             live_sensor_flags,
         )
 

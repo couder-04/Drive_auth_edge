@@ -11,8 +11,6 @@ from dashboard.app import app
 from hardware.fleet_telemetry import (
     FleetTelemetryIngest,
     FleetTelemetryReporter,
-    build_telemetry_payload,
-    fleet_opt_in_enabled,
 )
 
 ADMIN_HEADERS = {"X-API-Key": "test-dashboard-key"}

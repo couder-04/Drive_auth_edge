@@ -19,7 +19,6 @@ from driveauth.key_protection import (
     KeyProtector,
     SoftwareKeyProtector,
     configured_protector,
-    default_protector,
     read_store_key,
     write_store_key,
 )

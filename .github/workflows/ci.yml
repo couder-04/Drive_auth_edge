@@ -17,7 +17,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - name: Install ruff
-        run: pip install "ruff>=0.15"
+        run: pip install "ruff~=0.15.0"  # 0.16 turns on hundreds of new default rules
       - name: Ruff check
         run: ruff check driveauth hardware dashboard demo tests scripts
 
@@ -34,7 +34,7 @@ jobs:
       - name: Install
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev,dashboard,onnx]"
+          pip install -e ".[dev,dashboard,onnx,face]"
           pip install "httpx2>=2.0" "pytest-cov>=5.0"
       - name: Pytest with coverage
         env:
@@ -80,7 +80,7 @@ jobs:
       - name: Install
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev,dashboard]"
+          pip install -e ".[dev,dashboard,face]"
           pip install "httpx2>=2.0"
       - name: Strict subset
         env:

@@ -16,7 +16,6 @@ from __future__ import annotations
 import argparse
 import json
 import statistics
-import time
 from pathlib import Path
 
 
@@ -70,7 +69,6 @@ def recommend(store: Path) -> dict:
 
     profiles = _load_profiles(store)
     txn_counts = [int(p.get("txn_count", 0)) for p in profiles]
-    now = time.time()
     day_spans: list[float] = []
     for p in profiles:
         created = float(p.get("created_at", 0) or 0)

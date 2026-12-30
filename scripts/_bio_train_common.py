@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from driveauth.preprocess.voice import load_wav
+from driveauth.preprocess.voice import load_wav  # noqa: F401  (used by driver1_post_recapture_pipeline.py)
 
 ROOT = Path(__file__).resolve().parents[1]
 

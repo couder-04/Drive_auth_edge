@@ -19,7 +19,7 @@ from driveauth.preprocess.voice import (
 )
 from driveauth.ood_detector import OODDetector
 from driveauth.profile_store import ProfileStore
-from driveauth.key_protection import KeyProtector, SoftwareKeyProtector
+from driveauth.key_protection import KeyProtector
 from driveauth.template_store import TemplateStore, save_embedding
 
 logger = logging.getLogger("driveauth.enrollment")

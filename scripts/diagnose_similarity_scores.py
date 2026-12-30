@@ -275,7 +275,6 @@ def _eval_driver(store: Path, data_root: Path, driver_id: str, *, raw: bool) -> 
 
 def _cross_driver(store: Path, data_root: Path, drivers: list[str], *, raw: bool) -> dict:
     """Score each driver's enroll samples against every other driver's template."""
-    import cv2
 
     from driveauth.matchers.face import FaceMatcher
     from driveauth.matchers.voice import VoiceMatcher
